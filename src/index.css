@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-patnos-earth: #5A5A40;
+  --color-patnos-cream: #F5F5F0;
+  --color-patnos-sky: #A5C9CA;
+}
+
+body {
+  @apply bg-patnos-cream text-stone-900 font-sans;
+}
+
+.serif {
+  @apply font-serif;
+}

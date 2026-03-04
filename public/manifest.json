@@ -1,0 +1,24 @@
+{
+  "name": "Şıvan Oyunu",
+  "short_name": "Şıvan",
+  "description": "İzmir Patnoslular Derneği Şıvan (Çoban) Oyunu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1c1917",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://static.wixstatic.com/media/7e2174_eb89baf6897a414389c84c7c43086000~mv2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/7e2174_eb89baf6897a414389c84c7c43086000~mv2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
